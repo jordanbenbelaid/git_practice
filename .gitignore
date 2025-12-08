@@ -1,0 +1,5 @@
+#single file
+todo.txt
+
+#wildcard (all .txt files)
+*.txt
